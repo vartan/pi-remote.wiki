@@ -1,1 +1,1 @@
-
+Follow the instructions at [mvartan.com](http://mvartan.com/2014/11/25/controlling-your-tv-or-any-ir-device-with-raspberry-pi/)
